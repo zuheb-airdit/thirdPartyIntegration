@@ -1,0 +1,115 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "com.tpintegrations.thirdpartyintegration",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.7",
+      "toolsId": "c65b7d1a-b2f6-4d43-91cc-a8578db99698"
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "Vendor_Empanelment-Display": {
+          "semanticObject": "Vendor_Empanelment",
+          "action": "Display",
+          "title": "{{Vendor_Empanelment-Display.flpTitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.140.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.tpintegrations.thirdpartyintegration.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "com.tpintegrations.thirdpartyintegration.view",
+        "async": true,
+        "viewPath": "com.tpintegrations.thirdpartyintegration.view"
+      },
+      "routes": [
+        {
+          "name": "RouteIntegration",
+          "pattern": ":?query:",
+          "target": [
+            "TargetIntegration"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetIntegration": {
+          "id": "Integration",
+          "name": "Integration"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "com.tpintegrations.thirdpartyintegration.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "tp_integration"
+  }
+}

@@ -1,0 +1,12 @@
+/* Enter your custom styles here */
+.mainTitle{
+    font-size: xx-large;
+}
+
+.searchField {
+    padding-right: 10px;  /* Adds some spacing inside the search field */
+}
+
+.categoryDropdown {
+    padding-left: 10px;  /* Adds some spacing inside the ComboBox */
+}

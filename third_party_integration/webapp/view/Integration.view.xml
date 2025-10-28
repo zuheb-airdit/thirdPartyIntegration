@@ -1,0 +1,106 @@
+<mvc:View
+    controllerName="com.tpintegrations.thirdpartyintegration.controller.Integration"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:card="sap.f.cards"
+    xmlns:core="sap.ui.core"
+    displayBlock="true"
+    xmlns:w="sap.ui.integration.widgets"
+>
+    <Page
+        showNavButton="false"
+        showHeader="false"
+        backgroundDesign="Transparent"
+    >
+        <content>
+            <VBox class="sapUiResponsiveMargin">
+                <VBox class="sapUiLargeMarginBottom">
+                    <Title
+                        text="Third-Party Integration Settings"
+                        class="mainTitle"
+                    />
+                    <Text
+                        text="Connect your tools to automate workflows and sync data."
+                    />
+                </VBox>
+                <VBox class="integrationContainer">
+                    <HBox
+                        width="100%"
+                        class="sapUiMediumMarginBottom"
+                    >
+                        <VBox width="85%">
+                            <SearchField
+                                placeholder="Search Integrations..."
+                                class="searchField"
+                            />
+                        </VBox>
+                        <VBox>
+                            <ComboBox
+                                selectedKey="All Categories"
+                                class="categoryDropdown"
+                            >
+                                <items>
+                                    <core:Item
+                                        key="All Categories"
+                                        text="All Categories"
+                                    />
+                                </items>
+                            </ComboBox>
+                        </VBox>
+                    </HBox>
+                    <f:GridList
+                        id="gridLisst"
+                        items="{integrations>/items}"
+                    >
+                        <f:GridListItem>
+                            <VBox class="sapUiSmallMargin">
+                                <layoutData>
+                                    <FlexItemData
+                                        growFactor="1"
+                                        shrinkFactor="0"
+                                    />
+                                </layoutData>
+
+                                <!-- Icon for the integration -->
+                                <!-- <core:Icon
+                                    src="./Images/test.png"
+                                    size="2.625rem"
+                                    color="Default"
+                                    class="sapUiTinyMarginBottom"
+                                /> -->
+                                <Image
+                                    src="{integrations>icon}"
+                                    width="2.625rem"
+                                    height="2.625rem"
+                                    class="sapUiMediumMarginBottom"
+                                />
+
+                                <!-- Title for the integration -->
+                                <Title
+                                    text="{integrations>title}"
+                                    wrapping="true"
+                                    level="H4"
+                                    class="sapUiMediumMarginBottom"
+                                />
+
+                                <!-- Subtitle for the integration -->
+                                <Label
+                                    text="{integrations>subtitle}"
+                                    wrapping="true"
+                                />
+
+                                <!-- Manage button -->
+                                <Button
+                                    text="Manage"
+                                    press="onManagePress"
+                                    class="sapUiTinyMarginTop"
+                                />
+                            </VBox>
+                        </f:GridListItem>
+                    </f:GridList>
+                </VBox>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,82 @@
+{
+  "/outlook": {
+    "type": "List",
+    "header": {
+      "title": "Microsoft Outlook"
+    },
+    "content": {
+      "data": {
+        "json": {
+          "items": [
+            { "title": "Email Management" },
+            { "title": "Automation" }
+          ]
+        }
+      }
+    }
+  },
+  "/teams": {
+    "type": "List",
+    "header": {
+      "title": "Microsoft Teams"
+    },
+    "content": {
+      "data": {
+        "json": {
+          "items": [
+            { "title": "Collaboration" },
+            { "title": "Project Management" }
+          ]
+        }
+      }
+    }
+  },
+  "/apollo": {
+    "type": "List",
+    "header": {
+      "title": "Apollo.io"
+    },
+    "content": {
+      "data": {
+        "json": {
+          "items": [
+            { "title": "Sales Automation" },
+            { "title": "Lead Management" }
+          ]
+        }
+      }
+    }
+  },
+  "/googlemaps": {
+    "type": "List",
+    "header": {
+      "title": "Google Maps"
+    },
+    "content": {
+      "data": {
+        "json": {
+          "items": [
+            { "title": "Geolocation" },
+            { "title": "Route Planning" }
+          ]
+        }
+      }
+    }
+  },
+  "/gmail": {
+    "type": "List",
+    "header": {
+      "title": "Gmail"
+    },
+    "content": {
+      "data": {
+        "json": {
+          "items": [
+            { "title": "Email Automation" },
+            { "title": "Contact Sync" }
+          ]
+        }
+      }
+    }
+  }
+}
